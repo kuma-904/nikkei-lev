@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:23+09:00",
+  "generated_at": "2026-12-01T06:13+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
@@ -515,9 +515,9 @@
   },
   "overnight": {
     "available": true,
-    "us_ret_pct": 0.9,
-    "jpy_ret_pct": 0.23,
-    "fut_premium_pct": 2.39,
+    "us_ret_pct": 0.65,
+    "jpy_ret_pct": 0.19,
+    "fut_premium_pct": 2.13,
     "prediction": {
       "available": true,
       "side": "bull",
@@ -8854,8 +8854,8 @@
     {
       "id": "us",
       "name": "米国株（前日S&P500）",
-      "value": 0.9,
-      "display": "+0.90%",
+      "value": 0.65,
+      "display": "+0.65%",
       "signal": "bull",
       "reading": "前日プラス",
       "weight": 1.6,
@@ -8865,8 +8865,8 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": 0.23,
-      "display": "+0.23%",
+      "value": 0.19,
+      "display": "+0.19%",
       "signal": "bull",
       "reading": "円安方向",
       "weight": 1.2,
@@ -8876,8 +8876,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 2.39,
-      "display": "+2.39%",
+      "value": 2.13,
+      "display": "+2.13%",
       "signal": "bull",
       "reading": "現物より高い",
       "weight": 1.0,
