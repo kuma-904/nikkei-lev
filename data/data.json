@@ -1,23 +1,15 @@
 {
-  "generated_at": "2026-12-01T06:13+09:00",
+  "generated_at": "2026-12-01T20:43+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
     "name": "日経平均株価",
-    "last": 58711.11,
-    "prev_close": 57499.16,
-    "change": 1211.95,
-    "change_pct": 2.11,
-    "date": "2026-11-27",
+    "last": 60355.85,
+    "prev_close": 60070.75,
+    "change": 285.1,
+    "change_pct": 0.47,
+    "date": "2026-12-01",
     "history": [
-      {
-        "d": "2026-06-03",
-        "c": 68402.13
-      },
-      {
-        "d": "2026-06-04",
-        "c": 67470.69
-      },
       {
         "d": "2026-06-05",
         "c": 66588.12
@@ -489,48 +481,56 @@
       {
         "d": "2026-11-27",
         "c": 58711.11
+      },
+      {
+        "d": "2026-11-30",
+        "c": 60070.75
+      },
+      {
+        "d": "2026-12-01",
+        "c": 60355.85
       }
     ]
   },
   "verdict": {
-    "side": "bear",
-    "label": "ベア寄り",
-    "score": -17,
-    "conviction": 1,
-    "n_bull": 4,
-    "n_bear": 6,
-    "summary": "10指標中 強気4 / 弱気6。総合スコア -17。"
+    "side": "neutral",
+    "label": "様子見",
+    "score": 3,
+    "conviction": 0,
+    "n_bull": 5,
+    "n_bear": 4,
+    "summary": "10指標中 強気5 / 弱気4。総合スコア +3。"
   },
   "prediction": {
     "side": "bull",
     "label": "ブル寄り",
-    "up_probability": 0.644,
-    "sample_size": 87,
-    "avg_next_return_pct": 0.212,
-    "confidence": "高",
+    "up_probability": 0.667,
+    "sample_size": 36,
+    "avg_next_return_pct": 0.617,
+    "confidence": "中",
     "basis": "類似局面",
-    "note": "直近5年で、同じ状態（下降トレンド・RSIやや弱・MACD−）だった日は87回。そのうち翌日上昇は64%（類似局面ベース、サンプル信頼度：高）。",
-    "key": "down|low|neg",
+    "note": "直近5年で、同じ状態（下降トレンド・RSIやや弱・MACD＋）だった日は36回。そのうち翌日上昇は67%（類似局面ベース、サンプル信頼度：中）。",
+    "key": "down|low|pos",
     "lookback_years": 5
   },
   "overnight": {
     "available": true,
     "us_ret_pct": 0.65,
-    "jpy_ret_pct": 0.19,
-    "fut_premium_pct": 2.13,
+    "jpy_ret_pct": 0.16,
+    "fut_premium_pct": 0.98,
     "prediction": {
       "available": true,
       "side": "bull",
       "label": "ブル寄り",
-      "up_probability": 0.739,
-      "sample_size": 268,
+      "up_probability": 0.74,
+      "sample_size": 269,
       "avg_next_return_pct": 0.641,
       "confidence": "高",
-      "note": "前日に米国株上昇・ドル円円安となった翌営業日、日経が上昇したのは直近5年で268回中74%（米国株×ドル円、信頼度高）。"
+      "note": "前日に米国株上昇・ドル円円安となった翌営業日、日経が上昇したのは直近5年で269回中74%（米国株×ドル円、信頼度高）。"
     }
   },
   "regime": {
-    "adx": 38.9,
+    "adx": 36.9,
     "state": "trend",
     "cutoff": 23
   },
@@ -538,12 +538,12 @@
     "bull_mult": 4.3,
     "bear_mult": 3.8,
     "hold_days": 1,
-    "daily_move_pct": 2.47,
-    "swing_bull_pct": 10.6,
-    "swing_bear_pct": 9.4,
-    "today_bull_pct": 9.06,
-    "today_bear_pct": -8.01,
-    "realized_vol_annual_pct": 39.2,
+    "daily_move_pct": 2.49,
+    "swing_bull_pct": 10.7,
+    "swing_bear_pct": 9.5,
+    "today_bull_pct": 2.04,
+    "today_bear_pct": -1.8,
+    "realized_vol_annual_pct": 39.5,
     "decay_note": "1日で解約する運用なら、減価（複数日の再計算で効く目減り）はほぼ発生しません。効くのは往復コストと、方向が当たるかどうかです。",
     "cost_note": "勝っても往復コスト（信託報酬の日割り・信託財産留保額・購入時手数料など）が差し引かれます。料率は目論見書で要確認。"
   },
@@ -595,7 +595,7 @@
   "sources": [
     {
       "name": "日経平均",
-      "as_of": "2026-11-27",
+      "as_of": "2026-12-01",
       "provider": "Yahoo Finance (^N225)",
       "ok": true
     },
@@ -607,31 +607,31 @@
     },
     {
       "name": "ドル円",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "provider": "Yahoo JPY=X",
       "ok": true
     },
     {
       "name": "日経先物",
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-01",
       "provider": "Yahoo NIY=F",
       "ok": true
     }
   ],
   "track_record": {
-    "resolved": 57,
+    "resolved": 58,
     "verdict_hit_rate": 53.2,
     "verdict_n": 47,
-    "pred_hit_rate": 58.1,
-    "pred_n": 43,
-    "ov_hit_rate": 48.1,
-    "ov_n": 54,
+    "pred_hit_rate": 59.1,
+    "pred_n": 44,
+    "ov_hit_rate": 49.1,
+    "ov_n": 55,
     "since": "2026-09-01",
-    "total_logged": 58,
+    "total_logged": 59,
     "recent": [
       {
-        "date": "2026-11-30",
-        "close": 60070.75,
+        "date": "2026-12-01",
+        "close": 60355.85,
         "verdict_side": "neutral",
         "pred_side": "bull",
         "ov_side": "bull",
@@ -639,6 +639,17 @@
         "verdict_correct": null,
         "pred_correct": null,
         "ov_correct": null
+      },
+      {
+        "date": "2026-11-30",
+        "close": 60070.75,
+        "verdict_side": "neutral",
+        "pred_side": "bull",
+        "ov_side": "bull",
+        "next_ret": 0.475,
+        "verdict_correct": null,
+        "pred_correct": true,
+        "ov_correct": true
       },
       {
         "date": "2026-11-27",
@@ -749,28 +760,10 @@
         "verdict_correct": true,
         "pred_correct": false,
         "ov_correct": true
-      },
-      {
-        "date": "2026-11-12",
-        "close": 60819.36,
-        "verdict_side": "bear",
-        "pred_side": "bull",
-        "ov_side": "bear",
-        "next_ret": 1.64,
-        "verdict_correct": false,
-        "pred_correct": true,
-        "ov_correct": false
       }
     ]
   },
   "pred_samples": [
-    [
-      "2022-03-22",
-      "mid|high|pos",
-      2.998,
-      "nbbbbsb",
-      "T"
-    ],
     [
       "2022-03-23",
       "mid|high|pos",
@@ -8771,6 +8764,20 @@
       0.855,
       "sssssbb",
       "T"
+    ],
+    [
+      "2026-11-26",
+      "down|low|neg",
+      2.108,
+      "sssssbb",
+      "T"
+    ],
+    [
+      "2026-11-27",
+      "down|low|neg",
+      2.316,
+      "sssssbs",
+      "T"
     ]
   ],
   "indicators": [
@@ -8788,8 +8795,8 @@
     {
       "id": "cross",
       "name": "移動平均クロス",
-      "value": -4.82,
-      "display": "-4.82%",
+      "value": -2.72,
+      "display": "-2.72%",
       "signal": "bear",
       "reading": "短期<中期",
       "weight": 1.0,
@@ -8799,10 +8806,10 @@
     {
       "id": "rsi14",
       "name": "RSI (14)",
-      "value": 43.4,
-      "display": "43.4",
-      "signal": "bear",
-      "reading": "弱気",
+      "value": 49.1,
+      "display": "49.1",
+      "signal": "neutral",
+      "reading": "中立",
       "weight": 1.2,
       "detail": "買われすぎ・売られすぎを0〜100で示す指標。一般に70以上で過熱（反落警戒）、30以下で売られすぎ（反発期待）。50より上なら買い方優勢と見ます。",
       "group": "tech"
@@ -8810,10 +8817,10 @@
     {
       "id": "macd",
       "name": "MACD",
-      "value": -25.4,
-      "display": "-25.4",
-      "signal": "bear",
-      "reading": "下落の勢い",
+      "value": 291.1,
+      "display": "+291.1",
+      "signal": "bull",
+      "reading": "改善中",
       "weight": 0.3,
       "detail": "2本の移動平均の差から勢い（モメンタム）を見る指標。MACDが signal線を上抜け・ヒストグラムがプラスなら上昇の勢い、逆なら下落の勢い。",
       "group": "tech"
@@ -8821,10 +8828,10 @@
     {
       "id": "bb",
       "name": "ボリンジャーバンド %b",
-      "value": 0.35,
-      "display": "0.35",
-      "signal": "bear",
-      "reading": "中央より下",
+      "value": 0.61,
+      "display": "0.61",
+      "signal": "bull",
+      "reading": "中央より上",
       "weight": 1.3,
       "detail": "価格が変動幅（バンド）のどこにいるかを0〜1で表します。1超で上限突破＝過熱、0未満で下限突破＝売られすぎ。0.5が移動平均（真ん中）です。",
       "group": "tech"
@@ -8832,10 +8839,10 @@
     {
       "id": "stoch",
       "name": "ストキャスティクス",
-      "value": 45.9,
-      "display": "45.9",
-      "signal": "bull",
-      "reading": "上向き",
+      "value": 95.6,
+      "display": "95.6",
+      "signal": "bear",
+      "reading": "買われすぎ",
       "weight": 1.0,
       "detail": "一定期間の高値・安値の中で現在値がどの位置かを見る指標。80以上で買われすぎ、20以下で売られすぎ。%K が %D を上抜けると買いサイン。",
       "group": "tech"
@@ -8843,8 +8850,8 @@
     {
       "id": "dev25",
       "name": "25日移動平均乖離率",
-      "value": -3.08,
-      "display": "-3.08%",
+      "value": -0.03,
+      "display": "-0.03%",
       "signal": "bear",
       "reading": "平均より下",
       "weight": 2.2,
@@ -8865,8 +8872,8 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": 0.19,
-      "display": "+0.19%",
+      "value": 0.16,
+      "display": "+0.16%",
       "signal": "bull",
       "reading": "円安方向",
       "weight": 1.2,
@@ -8876,8 +8883,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 2.13,
-      "display": "+2.13%",
+      "value": 0.98,
+      "display": "+0.98%",
       "signal": "bull",
       "reading": "現物より高い",
       "weight": 1.0,
