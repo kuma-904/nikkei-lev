@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:31+09:00",
+  "generated_at": "2026-12-04T22:31+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
@@ -495,11 +495,11 @@
   "verdict": {
     "side": "neutral",
     "label": "様子見",
-    "score": 14,
-    "conviction": 1,
-    "n_bull": 5,
+    "score": 3,
+    "conviction": 0,
+    "n_bull": 4,
     "n_bear": 2,
-    "summary": "10指標中 強気5 / 弱気2。総合スコア +14。"
+    "summary": "10指標中 強気4 / 弱気2。総合スコア +3。"
   },
   "prediction": {
     "side": "neutral",
@@ -516,17 +516,17 @@
   "overnight": {
     "available": true,
     "us_ret_pct": 0.06,
-    "jpy_ret_pct": 0.32,
-    "fut_premium_pct": 0.88,
+    "jpy_ret_pct": -0.01,
+    "fut_premium_pct": 0.9,
     "prediction": {
       "available": true,
-      "side": "neutral",
-      "label": "五分五分",
-      "up_probability": 0.491,
-      "sample_size": 57,
-      "avg_next_return_pct": -0.065,
-      "confidence": "高",
-      "note": "前日に米国株横ばい・ドル円円安となった翌営業日、日経が上昇したのは直近5年で57回中49%（米国株×ドル円、信頼度高）。"
+      "side": "bull",
+      "label": "ブル寄り",
+      "up_probability": 0.571,
+      "sample_size": 35,
+      "avg_next_return_pct": 0.473,
+      "confidence": "中",
+      "note": "前日に米国株横ばい・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で35回中57%（米国株×ドル円、信頼度中）。"
     }
   },
   "regime": {
@@ -634,7 +634,7 @@
         "close": 59944.73,
         "verdict_side": "neutral",
         "pred_side": "neutral",
-        "ov_side": "neutral",
+        "ov_side": "bull",
         "next_ret": null,
         "verdict_correct": null,
         "pred_correct": null,
@@ -8872,10 +8872,10 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": 0.32,
-      "display": "+0.32%",
-      "signal": "bull",
-      "reading": "円安方向",
+      "value": -0.01,
+      "display": "-0.01%",
+      "signal": "neutral",
+      "reading": "ほぼ横ばい",
       "weight": 1.2,
       "group": "overnight",
       "detail": "前日のドル円の動き。円安(ドル円上昇)は輸出企業の採算改善期待から日経の追い風、円高は向かい風になりやすい。"
@@ -8883,8 +8883,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 0.88,
-      "display": "+0.88%",
+      "value": 0.9,
+      "display": "+0.90%",
       "signal": "bull",
       "reading": "現物より高い",
       "weight": 1.0,
