@@ -806,9 +806,9 @@
  },
  {
   "date": "2026-12-07",
-  "close": 59866.16,
+  "close": 59623.36,
   "verdict_side": "bear",
-  "verdict_score": -19,
+  "verdict_score": -21,
   "pred_side": "neutral",
   "pred_prob": 0.542,
   "ov_side": "bear",
