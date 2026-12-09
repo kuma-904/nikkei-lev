@@ -834,7 +834,7 @@
   "date": "2026-12-09",
   "close": 59354.99,
   "verdict_side": "neutral",
-  "verdict_score": 5,
+  "verdict_score": -3,
   "pred_side": "neutral",
   "pred_prob": 0.538,
   "ov_side": "bull",
