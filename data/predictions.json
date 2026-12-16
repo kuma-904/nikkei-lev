@@ -877,10 +877,10 @@
   "pred_side": "bull",
   "pred_prob": 0.684,
   "ov_side": "bear",
-  "next_ret": null,
-  "verdict_correct": null,
-  "pred_correct": null,
-  "ov_correct": null
+  "next_ret": -2.791,
+  "verdict_correct": true,
+  "pred_correct": false,
+  "ov_correct": true
  },
  {
   "date": "2026-12-15",
@@ -889,6 +889,19 @@
   "verdict_score": -40,
   "pred_side": "bull",
   "pred_prob": 0.684,
+  "ov_side": "bear",
+  "next_ret": null,
+  "verdict_correct": null,
+  "pred_correct": null,
+  "ov_correct": null
+ },
+ {
+  "date": "2026-12-16",
+  "close": 57045.56,
+  "verdict_side": "bear",
+  "verdict_score": -55,
+  "pred_side": "bull",
+  "pred_prob": 0.692,
   "ov_side": "bear",
   "next_ret": null,
   "verdict_correct": null,
