@@ -897,9 +897,9 @@
  },
  {
   "date": "2026-12-16",
-  "close": 57045.56,
+  "close": 58033.11,
   "verdict_side": "bear",
-  "verdict_score": -55,
+  "verdict_score": -40,
   "pred_side": "bull",
   "pred_prob": 0.692,
   "ov_side": "bear",
