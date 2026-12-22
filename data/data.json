@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:29+09:00",
+  "generated_at": "2026-12-22T23:54+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
@@ -493,13 +493,13 @@
     ]
   },
   "verdict": {
-    "side": "bull",
-    "label": "ブル寄り",
-    "score": 38,
-    "conviction": 2,
-    "n_bull": 5,
-    "n_bear": 2,
-    "summary": "10指標中 強気5 / 弱気2。総合スコア +38。"
+    "side": "neutral",
+    "label": "様子見",
+    "score": 10,
+    "conviction": 0,
+    "n_bull": 4,
+    "n_bear": 3,
+    "summary": "10指標中 強気4 / 弱気3。総合スコア +10。"
   },
   "prediction": {
     "side": "neutral",
@@ -515,18 +515,18 @@
   },
   "overnight": {
     "available": true,
-    "us_ret_pct": 0.66,
-    "jpy_ret_pct": -0.06,
-    "fut_premium_pct": -1.1,
+    "us_ret_pct": -0.63,
+    "jpy_ret_pct": -0.04,
+    "fut_premium_pct": -0.6,
     "prediction": {
       "available": true,
-      "side": "bull",
-      "label": "ブル寄り",
-      "up_probability": 0.683,
-      "sample_size": 101,
-      "avg_next_return_pct": 0.618,
+      "side": "bear",
+      "label": "ベア寄り",
+      "up_probability": 0.33,
+      "sample_size": 94,
+      "avg_next_return_pct": -0.698,
       "confidence": "高",
-      "note": "前日に米国株上昇・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で101回中68%（米国株×ドル円、信頼度高）。"
+      "note": "前日に米国株下落・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で94回中33%（米国株×ドル円、信頼度高）。"
     }
   },
   "regime": {
@@ -601,7 +601,7 @@
     },
     {
       "name": "米国株(S&P500)",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "provider": "Yahoo ^GSPC",
       "ok": true
     },
@@ -632,9 +632,9 @@
       {
         "date": "2026-12-22",
         "close": 61013.6,
-        "verdict_side": "bull",
+        "verdict_side": "neutral",
         "pred_side": "neutral",
-        "ov_side": "bull",
+        "ov_side": "bear",
         "next_ret": null,
         "verdict_correct": null,
         "pred_correct": null,
@@ -8861,10 +8861,10 @@
     {
       "id": "us",
       "name": "米国株（前日S&P500）",
-      "value": 0.66,
-      "display": "+0.66%",
-      "signal": "bull",
-      "reading": "前日プラス",
+      "value": -0.63,
+      "display": "-0.63%",
+      "signal": "bear",
+      "reading": "前日マイナス",
       "weight": 1.6,
       "group": "overnight",
       "detail": "前日の米国市場(S&P500)の騰落。日本株は米国株の影響を強く受け、前日の米国上昇は翌日の日経の追い風、下落は向かい風になりやすい。"
@@ -8872,8 +8872,8 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": -0.06,
-      "display": "-0.06%",
+      "value": -0.04,
+      "display": "-0.04%",
       "signal": "neutral",
       "reading": "ほぼ横ばい",
       "weight": 1.2,
@@ -8883,8 +8883,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": -1.1,
-      "display": "-1.10%",
+      "value": -0.6,
+      "display": "-0.60%",
       "signal": "bear",
       "reading": "現物より安い",
       "weight": 1.0,
