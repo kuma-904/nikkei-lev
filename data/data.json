@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T14:49+09:00",
+  "generated_at": "2026-12-23T22:06+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
     "name": "日経平均株価",
-    "last": 60204.2,
+    "last": 60196.63,
     "prev_close": 61438.76,
-    "change": -1234.56,
-    "change_pct": -2.01,
+    "change": -1242.13,
+    "change_pct": -2.02,
     "date": "2026-12-23",
     "history": [
       {
@@ -488,7 +488,7 @@
       },
       {
         "d": "2026-12-23",
-        "c": 60204.2
+        "c": 60196.63
       }
     ]
   },
@@ -516,8 +516,8 @@
   "overnight": {
     "available": true,
     "us_ret_pct": 0.66,
-    "jpy_ret_pct": -0.0,
-    "fut_premium_pct": 0.23,
+    "jpy_ret_pct": 0.03,
+    "fut_premium_pct": 0.45,
     "prediction": {
       "available": true,
       "side": "bull",
@@ -541,8 +541,8 @@
     "daily_move_pct": 1.82,
     "swing_bull_pct": 7.8,
     "swing_bear_pct": 6.9,
-    "today_bull_pct": -8.64,
-    "today_bear_pct": 7.64,
+    "today_bull_pct": -8.69,
+    "today_bear_pct": 7.68,
     "realized_vol_annual_pct": 28.9,
     "decay_note": "1日で解約する運用なら、減価（複数日の再計算で効く目減り）はほぼ発生しません。効くのは往復コストと、方向が当たるかどうかです。",
     "cost_note": "勝っても往復コスト（信託報酬の日割り・信託財産留保額・購入時手数料など）が差し引かれます。料率は目論見書で要確認。"
@@ -631,7 +631,7 @@
     "recent": [
       {
         "date": "2026-12-23",
-        "close": 60204.2,
+        "close": 60196.63,
         "verdict_side": "bull",
         "pred_side": "neutral",
         "ov_side": "bull",
@@ -8799,8 +8799,8 @@
     {
       "id": "rsi14",
       "name": "RSI (14)",
-      "value": 50.9,
-      "display": "50.9",
+      "value": 50.8,
+      "display": "50.8",
       "signal": "neutral",
       "reading": "中立",
       "weight": 1.2,
@@ -8810,8 +8810,8 @@
     {
       "id": "macd",
       "name": "MACD",
-      "value": 320.7,
-      "display": "+320.7",
+      "value": 320.2,
+      "display": "+320.2",
       "signal": "bull",
       "reading": "改善中",
       "weight": 0.3,
@@ -8832,8 +8832,8 @@
     {
       "id": "stoch",
       "name": "ストキャスティクス",
-      "value": 70.4,
-      "display": "70.4",
+      "value": 70.3,
+      "display": "70.3",
       "signal": "bear",
       "reading": "下向き",
       "weight": 1.0,
@@ -8843,8 +8843,8 @@
     {
       "id": "dev25",
       "name": "25日移動平均乖離率",
-      "value": 1.6,
-      "display": "+1.60%",
+      "value": 1.59,
+      "display": "+1.59%",
       "signal": "bull",
       "reading": "平均より上",
       "weight": 2.2,
@@ -8865,8 +8865,8 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": -0.0,
-      "display": "-0.00%",
+      "value": 0.03,
+      "display": "+0.03%",
       "signal": "neutral",
       "reading": "ほぼ横ばい",
       "weight": 1.2,
@@ -8876,8 +8876,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 0.23,
-      "display": "+0.23%",
+      "value": 0.45,
+      "display": "+0.45%",
       "signal": "bull",
       "reading": "現物より高い",
       "weight": 1.0,
