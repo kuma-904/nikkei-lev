@@ -959,5 +959,18 @@
   "verdict_correct": null,
   "pred_correct": null,
   "ov_correct": null
+ },
+ {
+  "date": "2026-12-23",
+  "close": 60341.97,
+  "verdict_side": "bull",
+  "verdict_score": 28,
+  "pred_side": "neutral",
+  "pred_prob": 0.525,
+  "ov_side": "bear",
+  "next_ret": null,
+  "verdict_correct": null,
+  "pred_correct": null,
+  "ov_correct": null
  }
 ]
