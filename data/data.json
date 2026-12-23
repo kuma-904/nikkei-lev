@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T12:16+09:00",
+  "generated_at": "2026-12-23T14:49+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
     "name": "日経平均株価",
-    "last": 60341.97,
+    "last": 60204.2,
     "prev_close": 61438.76,
-    "change": -1096.79,
-    "change_pct": -1.79,
+    "change": -1234.56,
+    "change_pct": -2.01,
     "date": "2026-12-23",
     "history": [
       {
@@ -488,18 +488,18 @@
       },
       {
         "d": "2026-12-23",
-        "c": 60341.97
+        "c": 60204.2
       }
     ]
   },
   "verdict": {
     "side": "bull",
     "label": "ブル寄り",
-    "score": 28,
-    "conviction": 1,
-    "n_bull": 5,
-    "n_bear": 2,
-    "summary": "10指標中 強気5 / 弱気2。総合スコア +28。"
+    "score": 55,
+    "conviction": 3,
+    "n_bull": 6,
+    "n_bear": 1,
+    "summary": "10指標中 強気6 / 弱気1。総合スコア +55。"
   },
   "prediction": {
     "side": "neutral",
@@ -515,22 +515,22 @@
   },
   "overnight": {
     "available": true,
-    "us_ret_pct": -0.42,
-    "jpy_ret_pct": -0.02,
-    "fut_premium_pct": 0.14,
+    "us_ret_pct": 0.66,
+    "jpy_ret_pct": -0.0,
+    "fut_premium_pct": 0.23,
     "prediction": {
       "available": true,
-      "side": "bear",
-      "label": "ベア寄り",
-      "up_probability": 0.326,
-      "sample_size": 95,
-      "avg_next_return_pct": -0.71,
+      "side": "bull",
+      "label": "ブル寄り",
+      "up_probability": 0.676,
+      "sample_size": 102,
+      "avg_next_return_pct": 0.593,
       "confidence": "高",
-      "note": "前日に米国株下落・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で95回中33%（米国株×ドル円、信頼度高）。"
+      "note": "前日に米国株上昇・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で102回中68%（米国株×ドル円、信頼度高）。"
     }
   },
   "regime": {
-    "adx": 23.3,
+    "adx": 23.4,
     "state": "trend",
     "cutoff": 23
   },
@@ -538,12 +538,12 @@
     "bull_mult": 4.3,
     "bear_mult": 3.8,
     "hold_days": 1,
-    "daily_move_pct": 1.81,
+    "daily_move_pct": 1.82,
     "swing_bull_pct": 7.8,
     "swing_bear_pct": 6.9,
-    "today_bull_pct": -7.68,
-    "today_bear_pct": 6.78,
-    "realized_vol_annual_pct": 28.7,
+    "today_bull_pct": -8.64,
+    "today_bear_pct": 7.64,
+    "realized_vol_annual_pct": 28.9,
     "decay_note": "1日で解約する運用なら、減価（複数日の再計算で効く目減り）はほぼ発生しません。効くのは往復コストと、方向が当たるかどうかです。",
     "cost_note": "勝っても往復コスト（信託報酬の日割り・信託財産留保額・購入時手数料など）が差し引かれます。料率は目論見書で要確認。"
   },
@@ -601,7 +601,7 @@
     },
     {
       "name": "米国株(S&P500)",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-21",
       "provider": "Yahoo ^GSPC",
       "ok": true
     },
@@ -613,7 +613,7 @@
     },
     {
       "name": "日経先物",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "provider": "Yahoo NIY=F",
       "ok": true
     }
@@ -631,10 +631,10 @@
     "recent": [
       {
         "date": "2026-12-23",
-        "close": 60341.97,
+        "close": 60204.2,
         "verdict_side": "bull",
         "pred_side": "neutral",
-        "ov_side": "bear",
+        "ov_side": "bull",
         "next_ret": null,
         "verdict_correct": null,
         "pred_correct": null,
@@ -8788,8 +8788,8 @@
     {
       "id": "cross",
       "name": "移動平均クロス",
-      "value": 1.27,
-      "display": "+1.27%",
+      "value": 1.23,
+      "display": "+1.23%",
       "signal": "bull",
       "reading": "短期>中期",
       "weight": 1.0,
@@ -8799,8 +8799,8 @@
     {
       "id": "rsi14",
       "name": "RSI (14)",
-      "value": 51.4,
-      "display": "51.4",
+      "value": 50.9,
+      "display": "50.9",
       "signal": "neutral",
       "reading": "中立",
       "weight": 1.2,
@@ -8810,8 +8810,8 @@
     {
       "id": "macd",
       "name": "MACD",
-      "value": 329.5,
-      "display": "+329.5",
+      "value": 320.7,
+      "display": "+320.7",
       "signal": "bull",
       "reading": "改善中",
       "weight": 0.3,
@@ -8821,8 +8821,8 @@
     {
       "id": "bb",
       "name": "ボリンジャーバンド %b",
-      "value": 0.68,
-      "display": "0.68",
+      "value": 0.65,
+      "display": "0.65",
       "signal": "bull",
       "reading": "中央より上",
       "weight": 1.3,
@@ -8832,8 +8832,8 @@
     {
       "id": "stoch",
       "name": "ストキャスティクス",
-      "value": 73.3,
-      "display": "73.3",
+      "value": 70.4,
+      "display": "70.4",
       "signal": "bear",
       "reading": "下向き",
       "weight": 1.0,
@@ -8843,8 +8843,8 @@
     {
       "id": "dev25",
       "name": "25日移動平均乖離率",
-      "value": 1.82,
-      "display": "+1.82%",
+      "value": 1.6,
+      "display": "+1.60%",
       "signal": "bull",
       "reading": "平均より上",
       "weight": 2.2,
@@ -8854,10 +8854,10 @@
     {
       "id": "us",
       "name": "米国株（前日S&P500）",
-      "value": -0.42,
-      "display": "-0.42%",
-      "signal": "bear",
-      "reading": "前日マイナス",
+      "value": 0.66,
+      "display": "+0.66%",
+      "signal": "bull",
+      "reading": "前日プラス",
       "weight": 1.6,
       "group": "overnight",
       "detail": "前日の米国市場(S&P500)の騰落。日本株は米国株の影響を強く受け、前日の米国上昇は翌日の日経の追い風、下落は向かい風になりやすい。"
@@ -8865,8 +8865,8 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": -0.02,
-      "display": "-0.02%",
+      "value": -0.0,
+      "display": "-0.00%",
       "signal": "neutral",
       "reading": "ほぼ横ばい",
       "weight": 1.2,
@@ -8876,8 +8876,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 0.14,
-      "display": "+0.14%",
+      "value": 0.23,
+      "display": "+0.23%",
       "signal": "bull",
       "reading": "現物より高い",
       "weight": 1.0,
