@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:14+09:00",
+  "generated_at": "2026-12-24T22:40+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
@@ -516,8 +516,8 @@
   "overnight": {
     "available": true,
     "us_ret_pct": 0.82,
-    "jpy_ret_pct": 0.21,
-    "fut_premium_pct": 0.61,
+    "jpy_ret_pct": 0.22,
+    "fut_premium_pct": 0.66,
     "prediction": {
       "available": true,
       "side": "bull",
@@ -8872,8 +8872,8 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": 0.21,
-      "display": "+0.21%",
+      "value": 0.22,
+      "display": "+0.22%",
       "signal": "bull",
       "reading": "円安方向",
       "weight": 1.2,
@@ -8883,8 +8883,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 0.61,
-      "display": "+0.61%",
+      "value": 0.66,
+      "display": "+0.66%",
       "signal": "bull",
       "reading": "現物より高い",
       "weight": 1.0,
