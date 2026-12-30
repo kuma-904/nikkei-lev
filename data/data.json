@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T12:28+09:00",
+  "generated_at": "2026-12-30T14:59+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
     "name": "日経平均株価",
-    "last": 60985.36,
+    "last": 61006.34,
     "prev_close": 60755.81,
-    "change": 229.55,
-    "change_pct": 0.38,
+    "change": 250.53,
+    "change_pct": 0.41,
     "date": "2026-12-30",
     "history": [
       {
@@ -488,18 +488,18 @@
       },
       {
         "d": "2026-12-30",
-        "c": 60985.36
+        "c": 61006.34
       }
     ]
   },
   "verdict": {
     "side": "bull",
     "label": "ブル寄り",
-    "score": 38,
-    "conviction": 2,
-    "n_bull": 6,
+    "score": 28,
+    "conviction": 1,
+    "n_bull": 5,
     "n_bear": 2,
-    "summary": "10指標中 強気6 / 弱気2。総合スコア +38。"
+    "summary": "10指標中 強気5 / 弱気2。総合スコア +28。"
   },
   "prediction": {
     "side": "neutral",
@@ -516,17 +516,17 @@
   "overnight": {
     "available": true,
     "us_ret_pct": -0.34,
-    "jpy_ret_pct": 0.12,
-    "fut_premium_pct": 0.15,
+    "jpy_ret_pct": -0.02,
+    "fut_premium_pct": 0.26,
     "prediction": {
       "available": true,
       "side": "bear",
       "label": "ベア寄り",
-      "up_probability": 0.329,
-      "sample_size": 237,
-      "avg_next_return_pct": -0.528,
+      "up_probability": 0.333,
+      "sample_size": 96,
+      "avg_next_return_pct": -0.684,
       "confidence": "高",
-      "note": "前日に米国株下落・ドル円円安となった翌営業日、日経が上昇したのは直近5年で237回中33%（米国株×ドル円、信頼度高）。"
+      "note": "前日に米国株下落・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で96回中33%（米国株×ドル円、信頼度高）。"
     }
   },
   "regime": {
@@ -541,8 +541,8 @@
     "daily_move_pct": 1.57,
     "swing_bull_pct": 6.7,
     "swing_bear_pct": 6.0,
-    "today_bull_pct": 1.62,
-    "today_bear_pct": -1.44,
+    "today_bull_pct": 1.77,
+    "today_bear_pct": -1.57,
     "realized_vol_annual_pct": 24.9,
     "decay_note": "1日で解約する運用なら、減価（複数日の再計算で効く目減り）はほぼ発生しません。効くのは往復コストと、方向が当たるかどうかです。",
     "cost_note": "勝っても往復コスト（信託報酬の日割り・信託財産留保額・購入時手数料など）が差し引かれます。料率は目論見書で要確認。"
@@ -613,7 +613,7 @@
     },
     {
       "name": "日経先物",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "provider": "Yahoo NIY=F",
       "ok": true
     }
@@ -631,7 +631,7 @@
     "recent": [
       {
         "date": "2026-12-30",
-        "close": 60985.36,
+        "close": 61006.34,
         "verdict_side": "bull",
         "pred_side": "neutral",
         "ov_side": "bear",
@@ -8806,8 +8806,8 @@
     {
       "id": "rsi14",
       "name": "RSI (14)",
-      "value": 53.9,
-      "display": "53.9",
+      "value": 54.0,
+      "display": "54.0",
       "signal": "neutral",
       "reading": "中立",
       "weight": 1.2,
@@ -8817,8 +8817,8 @@
     {
       "id": "macd",
       "name": "MACD",
-      "value": 227.0,
-      "display": "+227.0",
+      "value": 228.4,
+      "display": "+228.4",
       "signal": "bull",
       "reading": "上昇の勢い",
       "weight": 0.3,
@@ -8839,8 +8839,8 @@
     {
       "id": "stoch",
       "name": "ストキャスティクス",
-      "value": 64.2,
-      "display": "64.2",
+      "value": 65.3,
+      "display": "65.3",
       "signal": "bear",
       "reading": "下向き",
       "weight": 1.0,
@@ -8850,8 +8850,8 @@
     {
       "id": "dev25",
       "name": "25日移動平均乖離率",
-      "value": 1.94,
-      "display": "+1.94%",
+      "value": 1.98,
+      "display": "+1.98%",
       "signal": "bull",
       "reading": "平均より上",
       "weight": 2.2,
@@ -8872,10 +8872,10 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": 0.12,
-      "display": "+0.12%",
-      "signal": "bull",
-      "reading": "円安方向",
+      "value": -0.02,
+      "display": "-0.02%",
+      "signal": "neutral",
+      "reading": "ほぼ横ばい",
       "weight": 1.2,
       "group": "overnight",
       "detail": "前日のドル円の動き。円安(ドル円上昇)は輸出企業の採算改善期待から日経の追い風、円高は向かい風になりやすい。"
@@ -8883,8 +8883,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 0.15,
-      "display": "+0.15%",
+      "value": 0.26,
+      "display": "+0.26%",
       "signal": "bull",
       "reading": "現物より高い",
       "weight": 1.0,
