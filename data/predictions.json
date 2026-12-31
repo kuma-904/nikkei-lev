@@ -1029,7 +1029,7 @@
   "date": "2026-12-30",
   "close": 61060.46,
   "verdict_side": "neutral",
-  "verdict_score": 0,
+  "verdict_score": 10,
   "pred_side": "neutral",
   "pred_prob": 0.516,
   "ov_side": "bear",

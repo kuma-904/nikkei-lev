@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:00+09:00",
+  "generated_at": "2026-12-31T22:54+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
@@ -495,11 +495,11 @@
   "verdict": {
     "side": "neutral",
     "label": "様子見",
-    "score": 0,
+    "score": 10,
     "conviction": 0,
     "n_bull": 4,
-    "n_bear": 4,
-    "summary": "10指標中 強気4 / 弱気4。総合スコア +0。"
+    "n_bear": 3,
+    "summary": "10指標中 強気4 / 弱気3。総合スコア +10。"
   },
   "prediction": {
     "side": "neutral",
@@ -516,17 +516,17 @@
   "overnight": {
     "available": true,
     "us_ret_pct": -0.84,
-    "jpy_ret_pct": -0.2,
-    "fut_premium_pct": -0.82,
+    "jpy_ret_pct": -0.02,
+    "fut_premium_pct": -1.15,
     "prediction": {
       "available": true,
       "side": "bear",
       "label": "ベア寄り",
-      "up_probability": 0.348,
-      "sample_size": 164,
-      "avg_next_return_pct": -0.539,
+      "up_probability": 0.333,
+      "sample_size": 96,
+      "avg_next_return_pct": -0.684,
       "confidence": "高",
-      "note": "前日に米国株下落・ドル円円高となった翌営業日、日経が上昇したのは直近5年で164回中35%（米国株×ドル円、信頼度高）。"
+      "note": "前日に米国株下落・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で96回中33%（米国株×ドル円、信頼度高）。"
     }
   },
   "regime": {
@@ -613,7 +613,7 @@
     },
     {
       "name": "日経先物",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "provider": "Yahoo NIY=F",
       "ok": true
     }
@@ -8872,10 +8872,10 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": -0.2,
-      "display": "-0.20%",
-      "signal": "bear",
-      "reading": "円高方向",
+      "value": -0.02,
+      "display": "-0.02%",
+      "signal": "neutral",
+      "reading": "ほぼ横ばい",
       "weight": 1.2,
       "group": "overnight",
       "detail": "前日のドル円の動き。円安(ドル円上昇)は輸出企業の採算改善期待から日経の追い風、円高は向かい風になりやすい。"
@@ -8883,8 +8883,8 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": -0.82,
-      "display": "-0.82%",
+      "value": -1.15,
+      "display": "-1.15%",
       "signal": "bear",
       "reading": "現物より安い",
       "weight": 1.0,
