@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:02+09:00",
+  "generated_at": "2026-12-31T12:42+09:00",
   "is_sample": false,
   "source": "Yahoo Finance (^N225)",
   "index": {
@@ -493,13 +493,13 @@
     ]
   },
   "verdict": {
-    "side": "bull",
-    "label": "ブル寄り",
-    "score": 28,
-    "conviction": 1,
-    "n_bull": 5,
-    "n_bear": 2,
-    "summary": "10指標中 強気5 / 弱気2。総合スコア +28。"
+    "side": "neutral",
+    "label": "様子見",
+    "score": 0,
+    "conviction": 0,
+    "n_bull": 4,
+    "n_bear": 4,
+    "summary": "10指標中 強気4 / 弱気4。総合スコア +0。"
   },
   "prediction": {
     "side": "neutral",
@@ -515,18 +515,18 @@
   },
   "overnight": {
     "available": true,
-    "us_ret_pct": -0.34,
-    "jpy_ret_pct": -0.09,
-    "fut_premium_pct": 0.38,
+    "us_ret_pct": -0.84,
+    "jpy_ret_pct": -0.24,
+    "fut_premium_pct": -0.26,
     "prediction": {
       "available": true,
       "side": "bear",
       "label": "ベア寄り",
-      "up_probability": 0.333,
-      "sample_size": 96,
-      "avg_next_return_pct": -0.684,
+      "up_probability": 0.348,
+      "sample_size": 164,
+      "avg_next_return_pct": -0.539,
       "confidence": "高",
-      "note": "前日に米国株下落・ドル円横ばいとなった翌営業日、日経が上昇したのは直近5年で96回中33%（米国株×ドル円、信頼度高）。"
+      "note": "前日に米国株下落・ドル円円高となった翌営業日、日経が上昇したのは直近5年で164回中35%（米国株×ドル円、信頼度高）。"
     }
   },
   "regime": {
@@ -601,13 +601,13 @@
     },
     {
       "name": "米国株(S&P500)",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "provider": "Yahoo ^GSPC",
       "ok": true
     },
     {
       "name": "ドル円",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "provider": "Yahoo JPY=X",
       "ok": true
     },
@@ -632,7 +632,7 @@
       {
         "date": "2026-12-30",
         "close": 61060.46,
-        "verdict_side": "bull",
+        "verdict_side": "neutral",
         "pred_side": "neutral",
         "ov_side": "bear",
         "next_ret": null,
@@ -8861,8 +8861,8 @@
     {
       "id": "us",
       "name": "米国株（前日S&P500）",
-      "value": -0.34,
-      "display": "-0.34%",
+      "value": -0.84,
+      "display": "-0.84%",
       "signal": "bear",
       "reading": "前日マイナス",
       "weight": 1.6,
@@ -8872,10 +8872,10 @@
     {
       "id": "jpy",
       "name": "ドル円（前日）",
-      "value": -0.09,
-      "display": "-0.09%",
-      "signal": "neutral",
-      "reading": "ほぼ横ばい",
+      "value": -0.24,
+      "display": "-0.24%",
+      "signal": "bear",
+      "reading": "円高方向",
       "weight": 1.2,
       "group": "overnight",
       "detail": "前日のドル円の動き。円安(ドル円上昇)は輸出企業の採算改善期待から日経の追い風、円高は向かい風になりやすい。"
@@ -8883,10 +8883,10 @@
     {
       "id": "fut",
       "name": "日経先物 vs 現物",
-      "value": 0.38,
-      "display": "+0.38%",
-      "signal": "bull",
-      "reading": "現物より高い",
+      "value": -0.26,
+      "display": "-0.26%",
+      "signal": "bear",
+      "reading": "現物より安い",
       "weight": 1.0,
       "group": "overnight",
       "detail": "日経先物が現物(現在の日経平均)より高いか安いか。先物が高ければ市場は上を見ている目安。ただしEOD(日足)のため夜間の最新値ではない点に注意。"
