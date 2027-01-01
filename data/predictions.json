@@ -1028,8 +1028,8 @@
  {
   "date": "2026-12-30",
   "close": 61060.46,
-  "verdict_side": "neutral",
-  "verdict_score": 10,
+  "verdict_side": "bull",
+  "verdict_score": 21,
   "pred_side": "neutral",
   "pred_prob": 0.516,
   "ov_side": "bear",
